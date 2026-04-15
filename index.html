@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Meenakshi — AI/ML Engineer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">M<span>.</span></div>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact" class="nav-cta">Contact</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMobile()">About</a>
+  <a href="#skills" onclick="closeMobile()">Skills</a>
+  <a href="#experience" onclick="closeMobile()">Experience</a>
+  <a href="#projects" onclick="closeMobile()">Projects</a>
+  <a href="#contact" onclick="closeMobile()">Contact</a>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-bg"></div>
+  <div style="position:relative">
+    <div class="hero-tag">Available for Internships &amp; Entry-level Roles</div>
+    <h1>
+      <span class="name-line">Meenakshi</span>
+      <span class="name-line accent-word">AI/ML</span>
+      <span class="name-line">Engineer</span>
+    </h1>
+    <p class="hero-sub">CS undergrad specialising in AI, Machine Learning &amp; Data Analytics — building intelligent, data-driven solutions.</p>
+    <div class="hero-actions">
+      <a href="#projects" class="btn btn-primary">View Projects ↓</a>
+      <a href="mailto:meenakship0805@gmail.com" class="btn btn-ghost">Get in Touch</a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <span class="stat-num">8.87</span>
+        <span class="stat-label">SGPA / 10</span>
+      </div>
+      <div>
+        <span class="stat-num">2+</span>
+        <span class="stat-label">Internships</span>
+      </div>
+      <div>
+        <span class="stat-num">3+</span>
+        <span class="stat-label">Projects Built</span>
+      </div>
+      <div>
+        <span class="stat-num">3</span>
+        <span class="stat-label">Certifications</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-label">About</div>
+  <h2>Who I Am</h2>
+  <p class="section-desc">A builder at heart, driven by curiosity and code.</p>
+  <div class="about-grid reveal">
+    <div class="about-text">
+      <p>I'm <strong>Meenakshi</strong>, a Computer Science undergraduate at K.R. Mangalam University, specialising in <strong>AI/ML and Data Analytics</strong>.</p>
+      <p>From deploying LLM pipelines to building face-recognition systems and interactive dashboards — I love turning raw data into meaningful, real-world solutions.</p>
+      <p>I'm seeking <strong>internship or entry-level roles</strong> where I can apply my skills in Python, ML, and data analytics to create scalable, impactful products.</p>
+      <div style="margin-top: 1.5rem; display:flex; flex-wrap:wrap;">
+        <span class="info-pill"><span class="dot"></span> New Delhi, India</span>
+        <span class="info-pill"><span class="dot"></span> B.Tech CSE (AI-ML)</span>
+        <span class="info-pill"><span class="dot"></span> 2023 – 2027</span>
+        <span class="info-pill"><span class="dot"></span> Open to Work</span>
+      </div>
+    </div>
+    <div class="about-card">
+      <h3>🎓 Education</h3>
+      <div class="sgpa-badge">
+        <div>
+          <div class="sgpa-num">8.87/10</div>
+          <div class="sgpa-label">Current SGPA</div>
+        </div>
+        <div style="text-align:right; font-size:0.72rem; color:var(--muted)">K.R. Mangalam University<br/>Gurugram, Haryana<br/>Aug 2023 – June 2027</div>
+      </div>
+      <div style="font-size:0.8rem; color:var(--muted)">
+        Bachelor of Technology in Computer Science<br/>
+        <span style="color: var(--accent3)">Specialisation: Artificial Intelligence &amp; Machine Learning</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-label">Skills</div>
+  <h2>Tech Stack</h2>
+  <p class="section-desc">Tools and technologies I work with every day.</p>
+  <div class="skills-grid reveal">
+    <div class="skill-card">
+      <div class="skill-cat">Languages</div>
+      <div class="skill-tags">
+        <span class="tag">Python</span>
+        <span class="tag">Java</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+      </div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-cat">ML / AI</div>
+      <div class="skill-tags">
+        <span class="tag">scikit-learn</span>
+        <span class="tag">TensorFlow</span>
+        <span class="tag">PyTorch</span>
+        <span class="tag">Hugging Face</span>
+        <span class="tag">Prompt Eng.</span>
+      </div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-cat">Libraries</div>
+      <div class="skill-tags">
+        <span class="tag">Pandas</span>
+        <span class="tag">NumPy</span>
+        <span class="tag">Matplotlib</span>
+        <span class="tag">Seaborn</span>
+        <span class="tag">Tkinter</span>
+      </div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-cat">Databases &amp; Analytics</div>
+      <div class="skill-tags">
+        <span class="tag">SQL</span>
+        <span class="tag">Excel</span>
+        <span class="tag">Power BI</span>
+        <span class="tag">DAX</span>
+        <span class="tag">Power Query</span>
+      </div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-cat">Dev Tools</div>
+      <div class="skill-tags">
+        <span class="tag">VS Code</span>
+        <span class="tag">Jupyter</span>
+        <span class="tag">Google Colab</span>
+        <span class="tag">Git</span>
+        <span class="tag">GitHub</span>
+      </div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-cat">Soft Skills</div>
+      <div class="skill-tags">
+        <span class="tag">DSA</span>
+        <span class="tag">OOP</span>
+        <span class="tag">Communication</span>
+        <span class="tag">Teamwork</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="section-label">Experience</div>
+  <h2>Work History</h2>
+  <p class="section-desc">Hands-on industry experience in ML and AI.</p>
+  <div class="timeline reveal">
+    <div class="timeline-item">
+      <div class="timeline-period">Jul 2025 – Dec 2025</div>
+      <div class="timeline-title">LLM Based Model Deployment</div>
+      <div class="timeline-company">Prodigal AI</div>
+      <ul class="timeline-points">
+        <li>Completed a 6-month internship focused on LLM concepts and real-world deployment.</li>
+        <li>Developed and deployed Large Language Model (LLM) pipelines.</li>
+        <li>Gained hands-on experience in model integration, prompt engineering, and workflow optimization.</li>
+      </ul>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-period">Jul 2024 – Aug 2024</div>
+      <div class="timeline-title">Machine Learning Intern</div>
+      <div class="timeline-company">K.R. Mangalam University</div>
+      <ul class="timeline-points">
+        <li>Completed a 6-week internship focused on Machine Learning concepts and real-world applications.</li>
+        <li>Explored key ML algorithms including supervised and unsupervised learning techniques.</li>
+        <li>Gained hands-on experience in Python for data preprocessing, model training, and evaluation.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-label">Projects</div>
+  <h2>Things I've Built</h2>
+  <p class="section-desc">Real-world projects with real-world impact.</p>
+  <div class="projects-grid reveal">
+    <div class="project-card">
+      <div class="project-icon">🎯</div>
+      <div class="project-title">Attendance Monitoring System</div>
+      <div class="project-stack">
+        <span class="stack-tag">Python</span>
+        <span class="stack-tag">OpenCV</span>
+        <span class="stack-tag">Tkinter</span>
+        <span class="stack-tag">Pandas</span>
+        <span class="stack-tag">Excel</span>
+      </div>
+      <p class="project-desc">Face recognition-based attendance system that automates student attendance marking, logs records to Excel with timestamps, and is optimised for accurate, real-time face recognition.</p>
+      <a href="https://github.com" class="project-link" target="_blank">View Source →</a>
+    </div>
+    <div class="project-card">
+      <div class="project-icon">📊</div>
+      <div class="project-title">Power BI Sales Dashboard</div>
+      <div class="project-stack">
+        <span class="stack-tag">Power BI</span>
+        <span class="stack-tag">DAX</span>
+        <span class="stack-tag">Power Query</span>
+        <span class="stack-tag">Data Viz</span>
+      </div>
+      <p class="project-desc">Interactive E-Commerce Sales Dashboard visualising ₹438K revenue and ₹37K profit. Features custom DAX measures for KPIs, dynamic slicers, and KPI cards — all built with Power Query cleaned data.</p>
+      <a href="https://github.com" class="project-link" target="_blank">View Source →</a>
+    </div>
+    <div class="project-card">
+      <div class="project-icon">🏦</div>
+      <div class="project-title">PandeyJee Loan Wale</div>
+      <div class="project-stack">
+        <span class="stack-tag">HTML</span>
+        <span class="stack-tag">CSS</span>
+        <span class="stack-tag">JavaScript</span>
+      </div>
+      <p class="project-desc">Fully responsive financial services website for a Delhi NCR loan consultancy serving 10,000+ clients. Includes EMI Calculator, CIBIL Score Analyser, lead generation forms, and WhatsApp chat integration.</p>
+      <a href="https://github.com" class="project-link" target="_blank">View Source →</a>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- CERTIFICATIONS -->
+<section id="certs">
+  <div class="section-label">Certifications</div>
+  <h2>Credentials</h2>
+  <p class="section-desc">Validated learning from industry leaders.</p>
+  <div class="certs-row reveal">
+    <div class="cert-card">
+      <div class="cert-icon">🧠</div>
+      <div class="cert-name">Data Analysis with Python — IBM</div>
+    </div>
+    <div class="cert-card">
+      <div class="cert-icon">🤖</div>
+      <div class="cert-name">Mastering Machine Learning</div>
+    </div>
+    <div class="cert-card">
+      <div class="cert-icon">🚀</div>
+      <div class="cert-name">LLM Based Model Deployment</div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-wrap reveal">
+    <div class="contact-title">Let's <span>Connect</span></div>
+    <p class="contact-sub">Open to internships, entry-level roles, and interesting collaborations. Let's build something meaningful.</p>
+    <div class="contact-links">
+      <a href="mailto:meenakship0805@gmail.com" class="contact-link">✉️ meenakship0805@gmail.com</a>
+      <a href="tel:+918587837366" class="contact-link">📞 +91 85878 37366</a>
+      <a href="https://www.linkedin.com/in/meenakshi-pandey-82036a2aa/" target="_blank" class="contact-link">🔗 LinkedIn</a>
+      <a href="https://github.com/meenakship0805" target="_blank" class="contact-link">💻 GitHub</a>
+      <a href="https://leetcode.com/u/meenakshi0805/" target="_blank" class="contact-link">🧩 LeetCode</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Designed &amp; built with ♥ — Meenakshi © 2025 · New Delhi, India</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
